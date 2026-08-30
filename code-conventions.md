@@ -76,7 +76,7 @@ code. Contributors should also see the dedicated
   - Final static fields may be named in SCREAMING_SNAKE_CASE
 * Localized messages should be named like m_message_name
   - And that is the only place where snake_case is acceptable
-* Use prefixes where their use has been already estabilished (such as ExprSomeRandomThing)
+* Use prefixes where their use has been already established (such as ExprSomeRandomThing)
   - Otherwise, use postfixes (such as LoopSection)
   
 ## Comments
@@ -158,5 +158,5 @@ Your comments should look something like these:
   Biome.MUTATED_REDWOOD_TAIGA_HILLS // Bad - 1.9-1.12 edition
   Biome.GIANT_SPRUCE_TAIGA_HILLS // Bad - 1.13 edition
   // Yes, these are exactly same biomes. No, I have no idea why this is the case
-* Skript must run with assertations enabled; use them in your development environment
+* Skript must run with assertions enabled; use them in your development environment
   - JVM flag <code>-ea</code> is used to enable them
