@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Placeholder: social media work">
+  <defs>
+    <linearGradient id="ws-b" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#1c2029"/><stop offset="1" stop-color="#0a0b0e"/></linearGradient>
+    <radialGradient id="ws-g" cx="30%" cy="20%" r="70%"><stop offset="0" stop-color="#C8A46B" stop-opacity=".55"/><stop offset="1" stop-color="#C8A46B" stop-opacity="0"/></radialGradient>
+    <filter id="ws-n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".16"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1200" height="1400" fill="url(#ws-b)"/><rect width="1200" height="1400" fill="url(#ws-g)"/>
+  <g fill="none" stroke="#F3F0EA" stroke-opacity=".2">
+    <rect x="390" y="300" width="420" height="800" rx="52" stroke-width="1.6"/>
+    <rect x="430" y="380" width="340" height="340" rx="12" stroke-width="1"/>
+    <path d="M430 780h340M430 840h250M430 900h300M430 960h190" stroke-width="8" stroke-linecap="round" stroke-opacity=".13"/>
+  </g>
+  <circle cx="600" cy="550" r="46" fill="#F3F0EA" fill-opacity=".14"/>
+  <rect width="1200" height="1400" filter="url(#ws-n)" opacity=".5" style="mix-blend-mode:overlay"/>
+</svg>
