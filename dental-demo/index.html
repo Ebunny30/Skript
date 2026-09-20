@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lumina Dental Studio — Modern Dentistry, Beautifully Done</title>
+<meta name="description" content="Lumina Dental Studio is a demo website for a modern dental practice: general, cosmetic and restorative dentistry with same-week appointments." />
+<meta name="theme-color" content="#0f7d84" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#129463;</text></svg>" />
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__mark"><span></span><span></span><span></span></div>
+</div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="shell nav__inner">
+    <a class="brand" href="#top" aria-label="Lumina Dental Studio home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M16 5c-2.1-1.6-5-2.3-7.3-1.1C6 5.2 5 8.2 5.4 11.4c.3 2.5 1.2 4.6 1.8 7 .5 2.1.7 4.3 1.4 6.3.4 1.2 1.3 2.6 2.7 2.4 1.5-.2 1.9-2 2.2-3.2.4-1.6.7-3.4 1.8-4.6.6-.6 1.6-.6 2.2 0 1.1 1.2 1.4 3 1.8 4.6.3 1.2.7 3 2.2 3.2 1.4.2 2.3-1.2 2.7-2.4.7-2 .9-4.2 1.4-6.3.6-2.4 1.5-4.5 1.8-7C27.9 8.2 26.9 5.2 24.3 3.9 22 2.7 19.1 3.4 17 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand__text">Lumina<em>Dental Studio</em></span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#services" class="nav__link">Services</a>
+      <a href="#about" class="nav__link">Why Lumina</a>
+      <a href="#smiles" class="nav__link">Smiles</a>
+      <a href="#team" class="nav__link">Team</a>
+      <a href="#pricing" class="nav__link">Plans</a>
+      <a href="#faq" class="nav__link">FAQ</a>
+      <a href="#book" class="btn btn--sm btn--primary nav__cta" data-magnet="4">Book a visit</a>
+    </nav>
+
+    <div class="nav__side">
+      <a href="tel:+15550100199" class="nav__phone">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M6.6 3.5 9 3.9l1 3.6-2 1.4a12 12 0 0 0 5.1 5.1l1.4-2 3.6 1 .4 2.4a2 2 0 0 1-2 2.3A15.5 15.5 0 0 1 4.3 5.5a2 2 0 0 1 2.3-2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        (555) 010-0199
+      </a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav__progress" id="navProgress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__bg" aria-hidden="true">
+    <span class="blob blob--1" data-parallax="0.18"></span>
+    <span class="blob blob--2" data-parallax="-0.12"></span>
+    <span class="blob blob--3" data-parallax="0.08"></span>
+    <span class="grain"></span>
+  </div>
+
+  <div class="shell hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow reveal" data-reveal>
+        <span class="eyebrow__dot"></span> Now welcoming new patients
+      </p>
+
+      <h1 class="hero__title" data-split>
+        Dentistry that feels calm, careful and completely yours.
+      </h1>
+
+      <p class="hero__lead reveal" data-reveal data-delay="120">
+        Gentle, unhurried care in a studio designed to take the edge off. Same-week
+        appointments, transparent pricing and a team that explains everything before
+        it happens.
+      </p>
+
+      <div class="hero__actions reveal" data-reveal data-delay="200">
+        <a href="#book" class="btn btn--primary btn--lg" data-magnet="7">
+          Book a visit
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M5 12h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#services" class="btn btn--ghost btn--lg">Explore treatments</a>
+      </div>
+
+      <ul class="hero__trust reveal" data-reveal data-delay="280">
+        <li>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <span><strong>4.9</strong> average from 1,200+ reviews</span>
+        </li>
+        <li class="hero__trust-sep" aria-hidden="true"></li>
+        <li><span><strong>Same-week</strong> emergency slots</span></li>
+      </ul>
+    </div>
+
+    <div class="hero__visual reveal" data-reveal data-delay="160" data-hero-stage>
+      <div class="hero__card hero__card--main" data-tilt="7">
+        <div class="hero__card-art" data-depth="1.1">
+          <img src="assets/img/hero-patient.webp" width="864" height="1152"
+               alt="A patient smiling in a Lumina treatment room" fetchpriority="high" decoding="async" />
+        </div>
+        <div class="hero__card-foot" data-depth="0.5">
+          <div>
+            <strong>Smile design consult</strong>
+            <span>45 min &middot; complimentary</span>
+          </div>
+          <span class="pill pill--live"><i></i>3 slots left</span>
+        </div>
+        <span class="glare" data-glare aria-hidden="true"></span>
+      </div>
+
+      <div class="float-card float-card--a">
+        <span class="float-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <div><strong>No-wait policy</strong><span>Seen within 10 minutes</span></div>
+      </div>
+
+      <div class="float-card float-card--b">
+        <span class="float-card__avatars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div><strong>18 specialists</strong><span>One connected team</span></div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#services" class="scroll-cue" aria-label="Scroll to services">
+    <span class="scroll-cue__line" aria-hidden="true"></span>
+    Scroll
+  </a>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<section class="marquee" aria-label="Accepted insurance partners">
+  <div class="marquee__track">
+    <div class="marquee__row">
+      <span>Delta Care</span><i>◆</i><span>Northline Health</span><i>◆</i><span>BrightPath</span><i>◆</i>
+      <span>Meridian PPO</span><i>◆</i><span>Union Benefits</span><i>◆</i><span>CareFirst Plus</span><i>◆</i>
+    </div>
+    <div class="marquee__row" aria-hidden="true">
+      <span>Delta Care</span><i>◆</i><span>Northline Health</span><i>◆</i><span>BrightPath</span><i>◆</i>
+      <span>Meridian PPO</span><i>◆</i><span>Union Benefits</span><i>◆</i><span>CareFirst Plus</span><i>◆</i>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="shell">
+    <header class="section__head">
+      <p class="eyebrow reveal" data-reveal><span class="eyebrow__dot"></span> Treatments</p>
+      <h2 class="section__title reveal" data-reveal data-delay="60">
+        Everything your smile needs, under one calm roof.
+      </h2>
+      <p class="section__lead reveal" data-reveal data-delay="120">
+        From six-month check-ups to full smile makeovers — no referrals bouncing you
+        across town, no surprises on the invoice.
+      </p>
+    </header>
+
+    <div class="cards" data-stagger>
+      <article class="card reveal" data-reveal data-tilt="5">
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 4.6c-1.5-1.2-3.7-1.7-5.4-.8-1.9 1-2.7 3.2-2.4 5.5.2 1.8.9 3.4 1.3 5.1.4 1.6.5 3.2 1 4.7.3.9 1 1.9 2 1.8 1.1-.2 1.4-1.5 1.7-2.4.3-1.2.5-2.5 1.3-3.4.4-.5 1.2-.5 1.6 0 .8.9 1 2.2 1.3 3.4.2.9.5 2.2 1.6 2.4 1 .1 1.7-.9 2-1.8.5-1.5.6-3.1 1-4.7.4-1.7 1.1-3.3 1.3-5.1.3-2.3-.5-4.5-2.4-5.5-1.7-.9-3.9-.4-5.4.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <h3>General &amp; Preventive</h3>
+        <p>Exams, hygiene, digital X-rays and sealants that catch problems while they're still small and cheap to fix.</p>
+        <ul class="card__list"><li>Check-up &amp; clean</li><li>Fluoride &amp; sealants</li><li>Gum health therapy</li></ul>
+        <span class="card__link">From $89 <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M5 12h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="glare" data-glare aria-hidden="true"></span>
+      </article>
+
+      <article class="card card--feature reveal" data-reveal data-tilt="5">
+        <span class="card__badge">Most booked</span>
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="m12 3 1.9 4.6 5 .4-3.8 3.2 1.2 4.8L12 13.4 7.7 16l1.2-4.8L5.1 8l5-.4L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M19 17.5 20 20l2.5 1-2.5 1-1 2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/></svg>
+        </span>
+        <h3>Cosmetic &amp; Whitening</h3>
+        <p>Veneers, bonding and in-chair whitening previewed on screen first, so you approve the result before we start.</p>
+        <ul class="card__list"><li>Porcelain veneers</li><li>One-visit whitening</li><li>Digital smile preview</li></ul>
+        <span class="card__link">From $240 <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M5 12h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="glare" data-glare aria-hidden="true"></span>
+      </article>
+
+      <article class="card reveal" data-reveal data-tilt="5">
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="8.5" width="17" height="11" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M8 8.5V7a4 4 0 0 1 8 0v1.5M12 13v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <h3>Restorative</h3>
+        <p>Crowns, implants and bridges milled in-house. Most single-tooth repairs finish in one appointment.</p>
+        <ul class="card__list"><li>Same-day crowns</li><li>Dental implants</li><li>White fillings</li></ul>
+        <span class="card__link">From $320 <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M5 12h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="glare" data-glare aria-hidden="true"></span>
+      </article>
+
+      <article class="card reveal" data-reveal data-tilt="5">
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 0 1 16 0v4a4 4 0 0 1-4 4h-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="2.5" y="10.5" width="4" height="7" rx="2" stroke="currentColor" stroke-width="1.5"/><rect x="17.5" y="10.5" width="4" height="7" rx="2" stroke="currentColor" stroke-width="1.5"/></svg>
+        </span>
+        <h3>Invisible Aligners</h3>
+        <p>Clear, removable aligners with fortnightly check-ins by video. Average case closes in 7 months.</p>
+        <ul class="card__list"><li>3D scan, no putty</li><li>Remote monitoring</li><li>Retainers included</li></ul>
+        <span class="card__link">From $2,900 <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M5 12h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="glare" data-glare aria-hidden="true"></span>
+      </article>
+
+      <article class="card reveal" data-reveal data-tilt="5">
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.4-7.5-9.6A4.4 4.4 0 0 1 12 8.2a4.4 4.4 0 0 1 7.5 3.2C19.5 16.6 12 21 12 21Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </span>
+        <h3>Kids &amp; Family</h3>
+        <p>A dedicated kids' room, ceiling screens and clinicians who make a first visit something to look forward to.</p>
+        <ul class="card__list"><li>First-visit programme</li><li>Sedation options</li><li>Family block-booking</li></ul>
+        <span class="card__link">From $65 <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M5 12h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="glare" data-glare aria-hidden="true"></span>
+      </article>
+
+      <article class="card reveal" data-reveal data-tilt="5">
+        <span class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <h3>Emergency Care</h3>
+        <p>Chipped, knocked out or aching at 7am? Call the line and we hold slots every single day for urgent cases.</p>
+        <ul class="card__list"><li>Daily urgent slots</li><li>Out-of-hours triage</li><li>Pain relief first</li></ul>
+        <span class="card__link">Call now <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M5 12h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="glare" data-glare aria-hidden="true"></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="shell stats__grid">
+    <div class="stat reveal" data-reveal>
+      <span class="stat__num" data-count="24" data-suffix="+">0</span>
+      <span class="stat__label">Years caring for the neighbourhood</span>
+    </div>
+    <div class="stat reveal" data-reveal data-delay="80">
+      <span class="stat__num" data-count="38" data-suffix="k">0</span>
+      <span class="stat__label">Appointments completed</span>
+    </div>
+    <div class="stat reveal" data-reveal data-delay="160">
+      <span class="stat__num" data-count="4.9" data-decimals="1">0</span>
+      <span class="stat__label">Average patient rating</span>
+    </div>
+    <div class="stat reveal" data-reveal data-delay="240">
+      <span class="stat__num" data-count="98" data-suffix="%">0</span>
+      <span class="stat__label">Would recommend us to a friend</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section section--split" id="about">
+  <div class="shell split">
+    <div class="split__visual reveal" data-reveal>
+      <div class="collage" data-depth-scroll="1">
+        <div class="collage__pane collage__pane--1" data-parallax="0.05">
+          <img src="assets/img/studio.webp" width="880" height="1128" loading="lazy" decoding="async"
+               alt="The Lumina Dental Studio reception area" />
+          <span class="collage__label">The studio</span>
+        </div>
+        <div class="collage__pane collage__pane--2" data-parallax="-0.06">
+          <img src="assets/img/team-lead.webp" width="620" height="795" loading="lazy" decoding="async"
+               alt="Dr. Elena Marsh, principal dentist" />
+        </div>
+        <div class="collage__quote">
+          <p>“I used to dread the chair. Now I bring my kids here.”</p>
+          <span>— Priya R., patient since 2019</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="split__copy">
+      <p class="eyebrow reveal" data-reveal><span class="eyebrow__dot"></span> Why Lumina</p>
+      <h2 class="section__title reveal" data-reveal data-delay="60">
+        We fixed the parts of the dentist that people hate.
+      </h2>
+      <p class="section__lead reveal" data-reveal data-delay="110">
+        Not the drilling — the waiting, the jargon, the invoice that arrives like a
+        plot twist. Here's what we do differently.
+      </p>
+
+      <ul class="features" data-stagger>
+        <li class="feature reveal" data-reveal>
+          <span class="feature__num">01</span>
+          <div>
+            <h3>Prices quoted before we begin</h3>
+            <p>A written plan with every line itemised, plus what your insurance is likely to cover. Approve it, or don't.</p>
+          </div>
+        </li>
+        <li class="feature reveal" data-reveal>
+          <span class="feature__num">02</span>
+          <div>
+            <h3>Ten-minute no-wait promise</h3>
+            <p>Seen more than ten minutes late and your hygiene visit is on us. It has happened four times this year.</p>
+          </div>
+        </li>
+        <li class="feature reveal" data-reveal>
+          <span class="feature__num">03</span>
+          <div>
+            <h3>Built for anxious patients</h3>
+            <p>Noise-cancelling headphones, weighted blankets, a stop-signal you control, and sedation whenever you want it.</p>
+          </div>
+        </li>
+        <li class="feature reveal" data-reveal>
+          <span class="feature__num">04</span>
+          <div>
+            <h3>One team, one record</h3>
+            <p>Hygienists, surgeons and orthodontists share the same notes, so you never repeat your story twice.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SMILE GALLERY ============ -->
+<section class="section section--tint" id="smiles">
+  <div class="shell">
+    <header class="section__head section__head--center">
+      <p class="eyebrow reveal" data-reveal><span class="eyebrow__dot"></span> Smile gallery</p>
+      <h2 class="section__title reveal" data-reveal data-delay="60">Drag to see the difference.</h2>
+      <p class="section__lead reveal" data-reveal data-delay="110">
+        A composite veneer case, six weeks start to finish. Illustration shown — swap
+        in your own clinical photography.
+      </p>
+    </header>
+
+    <div class="compare reveal" data-reveal data-delay="150">
+      <div class="compare__frame" id="compare" tabindex="0" role="slider"
+           aria-label="Before and after comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <div class="compare__side compare__side--after">
+          <span class="compare__tag compare__tag--after">After</span>
+          <svg class="smile smile--after" viewBox="0 0 420 290" role="img" aria-label="Illustration of a smile, after treatment"><defs><linearGradient id="enAfter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf6f6"/></linearGradient><linearGradient id="gumafter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8899a"/><stop offset="1" stop-color="#c9566d"/></linearGradient></defs><path d="M34 128c44-52 108-78 176-78s132 26 176 78c-30 84-100 132-176 132S64 212 34 128Z" fill="url(#gumafter)" opacity="0.9"/><path d="M34 128c44-52 108-78 176-78s132 26 176 78c-30 84-100 132-176 132S64 212 34 128Z" fill="#6d1f30" opacity=".35"/><g class="smile__teeth"><rect x="67.5" y="104.0" width="21.0" height="28.0" rx="7.1" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(-15.0 78.0 118.0)"/><rect x="92.0" y="89.0" width="24.0" height="34.0" rx="8.2" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(-10.0 104.0 106.0)"/><rect x="118.5" y="79.0" width="27.0" height="40.0" rx="9.2" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(-6.0 132.0 99.0)"/><rect x="148.5" y="72.5" width="29.0" height="45.0" rx="9.9" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(-2.0 163.0 95.0)"/><rect x="180.5" y="70.5" width="31.0" height="47.0" rx="10.5" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(0.0 196.0 94.0)"/><rect x="213.5" y="71.5" width="31.0" height="47.0" rx="10.5" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(2.0 229.0 95.0)"/><rect x="246.5" y="76.5" width="29.0" height="45.0" rx="9.9" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(5.0 261.0 99.0)"/><rect x="277.5" y="86.0" width="27.0" height="40.0" rx="9.2" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(9.0 291.0 106.0)"/><rect x="305.0" y="101.0" width="24.0" height="34.0" rx="8.2" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(14.0 317.0 118.0)"/><rect x="329.5" y="119.0" width="21.0" height="28.0" rx="7.1" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(18.0 340.0 133.0)"/><rect x="83.0" y="165.0" width="18.0" height="22.0" rx="6.1" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(-14.0 92.0 176.0)"/><rect x="107.0" y="171.5" width="20.0" height="25.0" rx="6.8" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(-9.0 117.0 184.0)"/><rect x="133.0" y="175.0" width="22.0" height="28.0" rx="7.5" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(-5.0 144.0 189.0)"/><rect x="161.5" y="177.0" width="23.0" height="30.0" rx="7.8" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(-2.0 173.0 192.0)"/><rect x="190.0" y="177.5" width="24.0" height="31.0" rx="8.2" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(0.0 202.0 193.0)"/><rect x="219.5" y="177.0" width="23.0" height="30.0" rx="7.8" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(2.0 231.0 192.0)"/><rect x="248.0" y="175.0" width="22.0" height="28.0" rx="7.5" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(5.0 259.0 189.0)"/><rect x="276.0" y="171.5" width="20.0" height="25.0" rx="6.8" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(9.0 286.0 184.0)"/><rect x="301.0" y="165.0" width="18.0" height="22.0" rx="6.1" fill="url(#enAfter)" stroke="#cfe4e4" stroke-width="1.1" transform="rotate(14.0 310.0 176.0)"/></g><g class="sparkle" style="--d:0s" transform="translate(330 66) scale(1.0)"><path d="M0-16c1.8 9.4 4.8 12.4 14.2 14.2C4.8 0 1.8 3 0 12.4-1.8 3-4.8 0-14.2-1.8-4.8-3.6-1.8-6.6 0-16Z" fill="#ffffff"/></g><g class="sparkle" style="--d:0.6s" transform="translate(368 104) scale(0.7)"><path d="M0-16c1.8 9.4 4.8 12.4 14.2 14.2C4.8 0 1.8 3 0 12.4-1.8 3-4.8 0-14.2-1.8-4.8-3.6-1.8-6.6 0-16Z" fill="#ffffff"/></g><g class="sparkle" style="--d:1.2s" transform="translate(300 44) scale(0.55)"><path d="M0-16c1.8 9.4 4.8 12.4 14.2 14.2C4.8 0 1.8 3 0 12.4-1.8 3-4.8 0-14.2-1.8-4.8-3.6-1.8-6.6 0-16Z" fill="#ffffff"/></g></svg>
+        </div>
+        <div class="compare__side compare__side--before" id="compareBefore">
+          <span class="compare__tag compare__tag--before">Before</span>
+          <svg class="smile smile--before" viewBox="0 0 420 290" role="img" aria-label="Illustration of a smile, before treatment"><defs><linearGradient id="enBefore" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e3bd"/><stop offset="1" stop-color="#ddc38f"/></linearGradient><linearGradient id="gumbefore" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cf7183"/><stop offset="1" stop-color="#a8455a"/></linearGradient></defs><path d="M34 128c44-52 108-78 176-78s132 26 176 78c-30 84-100 132-176 132S64 212 34 128Z" fill="url(#gumbefore)" opacity="0.82"/><path d="M34 128c44-52 108-78 176-78s132 26 176 78c-30 84-100 132-176 132S64 212 34 128Z" fill="#6d1f30" opacity=".35"/><g class="smile__teeth"><rect x="67.9" y="104.6" width="20.2" height="26.9" rx="6.9" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(-21.0 78.0 118.0)"/><rect x="92.5" y="89.7" width="23.0" height="32.6" rx="7.8" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(-5.0 104.0 106.0)"/><rect x="119.0" y="82.8" width="25.9" height="38.4" rx="8.8" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(-10.0 132.0 99.0)"/><rect x="149.9" y="74.8" width="26.1" height="40.5" rx="8.9" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(5.0 163.0 95.0)"/><rect x="186.1" y="76.4" width="29.8" height="45.1" rx="10.1" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(-3.0 201.0 94.0)"/><rect x="208.1" y="72.4" width="29.8" height="45.1" rx="10.1" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(6.0 223.0 95.0)"/><rect x="247.9" y="78.8" width="26.1" height="40.5" rx="8.9" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(-1.0 261.0 99.0)"/><rect x="278.0" y="89.8" width="25.9" height="38.4" rx="8.8" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(14.0 291.0 106.0)"/><rect x="305.5" y="101.7" width="23.0" height="32.6" rx="7.8" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(10.0 317.0 118.0)"/><rect x="329.9" y="119.6" width="20.2" height="26.9" rx="6.9" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(24.0 340.0 133.0)"/><rect x="83.7" y="167.9" width="16.6" height="20.2" rx="5.6" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(-9.0 92.0 176.0)"/><rect x="107.8" y="174.5" width="18.4" height="23.0" rx="6.3" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(-15.0 117.0 184.0)"/><rect x="133.9" y="178.1" width="20.2" height="25.8" rx="6.9" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(-1.0 144.0 189.0)"/><rect x="162.4" y="180.2" width="21.2" height="27.6" rx="7.2" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(-7.0 173.0 192.0)"/><rect x="191.0" y="180.7" width="22.1" height="28.5" rx="7.5" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(6.0 202.0 193.0)"/><rect x="220.4" y="180.2" width="21.2" height="27.6" rx="7.2" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(-2.0 231.0 192.0)"/><rect x="248.9" y="178.1" width="20.2" height="25.8" rx="6.9" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(10.0 259.0 189.0)"/><rect x="276.8" y="174.5" width="18.4" height="23.0" rx="6.3" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(3.0 286.0 184.0)"/><rect x="301.7" y="167.9" width="16.6" height="20.2" rx="5.6" fill="url(#enBefore)" stroke="#c2a46e" stroke-width="1.1" transform="rotate(18.0 310.0 176.0)"/></g></svg>
+        </div>
+        <div class="compare__handle" id="compareHandle" aria-hidden="true">
+          <span class="compare__grip">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 7 5 12l4 5M15 7l4 5-4 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+      </div>
+      <p class="compare__hint">Drag the handle — or use ← → keys</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section class="section" id="team">
+  <div class="shell">
+    <header class="section__head">
+      <p class="eyebrow reveal" data-reveal><span class="eyebrow__dot"></span> The team</p>
+      <h2 class="section__title reveal" data-reveal data-delay="60">Faces you'll actually see again.</h2>
+      <p class="section__lead reveal" data-reveal data-delay="110">
+        You're assigned a lead clinician on day one. They stay with you — through the
+        check-ups, the crowns and everything after.
+      </p>
+    </header>
+
+    <div class="team" data-stagger>
+      <article class="member reveal" data-reveal>
+        <div class="member__photo member__photo--1"><span class="member__initials">EM</span></div>
+        <h3>Dr. Elena Marsh</h3>
+        <p class="member__role">Principal Dentist · Implantology</p>
+        <p class="member__bio">Restores complex cases and still does her own follow-up calls on a Friday evening.</p>
+      </article>
+      <article class="member reveal" data-reveal>
+        <div class="member__photo member__photo--2"><span class="member__initials">TO</span></div>
+        <h3>Dr. Tobi Okafor</h3>
+        <p class="member__role">Cosmetic &amp; Restorative</p>
+        <p class="member__bio">Designs veneer cases digitally so you see the result before a single tooth is touched.</p>
+      </article>
+      <article class="member reveal" data-reveal>
+        <div class="member__photo member__photo--3"><span class="member__initials">SK</span></div>
+        <h3>Dr. Sana Kaur</h3>
+        <p class="member__role">Orthodontics · Aligners</p>
+        <p class="member__bio">Has straightened 900+ smiles and will happily argue that retainers are forever.</p>
+      </article>
+      <article class="member reveal" data-reveal>
+        <div class="member__photo member__photo--4"><span class="member__initials">JV</span></div>
+        <h3>Jonas Vance</h3>
+        <p class="member__role">Lead Hygienist</p>
+        <p class="member__bio">Runs the gum health programme and the gentlest scale-and-polish in the county.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section section--dark" id="reviews">
+  <div class="shell">
+    <header class="section__head section__head--center section__head--invert">
+      <p class="eyebrow eyebrow--invert reveal" data-reveal><span class="eyebrow__dot"></span> Patient stories</p>
+      <h2 class="section__title reveal" data-reveal data-delay="60">Nine hundred five-star reviews, give or take.</h2>
+    </header>
+
+    <div class="quotes reveal" data-reveal data-delay="120">
+      <div class="quotes__viewport">
+        <ul class="quotes__track" id="quoteTrack">
+          <li class="quote" data-quote>
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <blockquote>I hadn't been to a dentist in nine years because of anxiety. They gave me a stop signal, talked me through every step, and I've now kept four appointments in a row. Genuinely life-changing.</blockquote>
+            <footer><span class="quote__avatar">MA</span><div><strong>Marcus A.</strong><span>Whitening &amp; hygiene</span></div></footer>
+          </li>
+          <li class="quote" data-quote>
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <blockquote>The quote they gave me on day one was the number on the final invoice. After years of dental billing surprises, I can't tell you how much that matters.</blockquote>
+            <footer><span class="quote__avatar">HL</span><div><strong>Hannah L.</strong><span>Implant restoration</span></div></footer>
+          </li>
+          <li class="quote" data-quote>
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <blockquote>My daughter asked when we're going back. To the dentist. She's seven. I still don't fully understand what they did, but it worked.</blockquote>
+            <footer><span class="quote__avatar">DR</span><div><strong>Daniel R.</strong><span>Family plan</span></div></footer>
+          </li>
+          <li class="quote" data-quote>
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <blockquote>Cracked a molar on a Sunday. They called me back within the hour and had me in a chair by nine on Monday morning. Same-day crown, out by lunch.</blockquote>
+            <footer><span class="quote__avatar">YC</span><div><strong>Yuki C.</strong><span>Emergency &amp; crown</span></div></footer>
+          </li>
+        </ul>
+      </div>
+
+      <div class="quotes__controls">
+        <button class="qbtn" id="quotePrev" aria-label="Previous review">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M14 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="quotes__dots" id="quoteDots" role="tablist" aria-label="Choose review"></div>
+        <button class="qbtn" id="quoteNext" aria-label="Next review">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M10 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section" id="pricing">
+  <div class="shell">
+    <header class="section__head section__head--center">
+      <p class="eyebrow reveal" data-reveal><span class="eyebrow__dot"></span> Membership</p>
+      <h2 class="section__title reveal" data-reveal data-delay="60">No insurance? Join a plan instead.</h2>
+      <p class="section__lead reveal" data-reveal data-delay="110">
+        Flat monthly membership, no deductibles, no annual maximum, no claim forms.
+        Cancel any time.
+      </p>
+      <div class="toggle reveal" data-reveal data-delay="160">
+        <button class="toggle__opt is-active" data-cycle="month">Monthly</button>
+        <button class="toggle__opt" data-cycle="year">Yearly <em>save 15%</em></button>
+        <span class="toggle__pill" aria-hidden="true"></span>
+      </div>
+    </header>
+
+    <div class="plans" data-stagger>
+      <article class="plan reveal" data-reveal data-tilt="4">
+        <h3>Essential</h3>
+        <p class="plan__for">Healthy mouths on maintenance</p>
+        <div class="plan__price"><span class="plan__cur">$</span><span class="plan__amt" data-month="24" data-year="245">24</span><span class="plan__per" data-per>/month</span></div>
+        <ul class="plan__list">
+          <li>2 check-ups &amp; cleans a year</li>
+          <li>Digital X-rays included</li>
+          <li>15% off all treatments</li>
+          <li>Emergency triage line</li>
+        </ul>
+        <a href="#book" class="btn btn--ghost btn--block">Choose Essential</a>
+      <span class="glare" data-glare aria-hidden="true"></span>
+      </article>
+
+      <article class="plan plan--best reveal" data-reveal data-tilt="4">
+        <span class="plan__flag">Most popular</span>
+        <h3>Complete</h3>
+        <p class="plan__for">The one most families pick</p>
+        <div class="plan__price"><span class="plan__cur">$</span><span class="plan__amt" data-month="42" data-year="428">42</span><span class="plan__per" data-per>/month</span></div>
+        <ul class="plan__list">
+          <li>Everything in Essential</li>
+          <li>3 hygiene visits a year</li>
+          <li>1 whitening top-up annually</li>
+          <li>25% off all treatments</li>
+          <li>Priority same-day slots</li>
+        </ul>
+        <a href="#book" class="btn btn--primary btn--block">Choose Complete</a>
+      <span class="glare" data-glare aria-hidden="true"></span>
+      </article>
+
+      <article class="plan reveal" data-reveal data-tilt="4">
+        <h3>Family</h3>
+        <p class="plan__for">Two adults, up to three kids</p>
+        <div class="plan__price"><span class="plan__cur">$</span><span class="plan__amt" data-month="89" data-year="908">89</span><span class="plan__per" data-per>/month</span></div>
+        <ul class="plan__list">
+          <li>Complete cover for everyone</li>
+          <li>Free kids' first-visit programme</li>
+          <li>Block-booked family slots</li>
+          <li>25% off all treatments</li>
+        </ul>
+        <a href="#book" class="btn btn--ghost btn--block">Choose Family</a>
+      <span class="glare" data-glare aria-hidden="true"></span>
+      </article>
+    </div>
+    <p class="plans__note reveal" data-reveal>Illustrative pricing for demonstration purposes only.</p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section--tint" id="faq">
+  <div class="shell faq-wrap">
+    <div class="faq__intro">
+      <p class="eyebrow reveal" data-reveal><span class="eyebrow__dot"></span> Questions</p>
+      <h2 class="section__title reveal" data-reveal data-delay="60">Before you book.</h2>
+      <p class="section__lead reveal" data-reveal data-delay="110">
+        Still unsure about something? The front desk answers the phone between
+        7am and 7pm, and nobody there works on commission.
+      </p>
+      <a href="#book" class="btn btn--primary reveal" data-reveal data-delay="160">Book a visit</a>
+    </div>
+
+    <div class="faq" data-stagger>
+      <details class="faq__item reveal" data-reveal open>
+        <summary>Do you take my insurance?<span class="faq__chev" aria-hidden="true"></span></summary>
+        <div class="faq__body"><p>We're in-network with most major providers and will file the claim for you. Send us a photo of your card before the visit and we'll confirm your coverage in writing — usually within a couple of hours.</p></div>
+      </details>
+      <details class="faq__item reveal" data-reveal>
+        <summary>I'm genuinely terrified of the dentist. Can you help?<span class="faq__chev" aria-hidden="true"></span></summary>
+        <div class="faq__body"><p>A third of our patients said the same on their first form. Start with a chat in a normal room — no chair, no instruments. From there we go at whatever pace you set, with sedation available for anything you'd rather sleep through.</p></div>
+      </details>
+      <details class="faq__item reveal" data-reveal>
+        <summary>How quickly can I be seen?<span class="faq__chev" aria-hidden="true"></span></summary>
+        <div class="faq__body"><p>Routine appointments usually land within the same week. We hold urgent slots open every day, so if you're in pain, call rather than book online and we'll fit you in.</p></div>
+      </details>
+      <details class="faq__item reveal" data-reveal>
+        <summary>What does a first visit actually involve?<span class="faq__chev" aria-hidden="true"></span></summary>
+        <div class="faq__body"><p>Sixty minutes: a full examination, digital X-rays, an oral cancer screening and a scan of your bite. You leave with a written plan, prices attached, and zero obligation to book anything.</p></div>
+      </details>
+      <details class="faq__item reveal" data-reveal>
+        <summary>Can I spread the cost of treatment?<span class="faq__chev" aria-hidden="true"></span></summary>
+        <div class="faq__body"><p>Yes — interest-free over 12 months on treatment plans above $500, subject to approval. Longer terms are available for implant and orthodontic cases.</p></div>
+      </details>
+      <details class="faq__item reveal" data-reveal>
+        <summary>Where do I park?<span class="faq__chev" aria-hidden="true"></span></summary>
+        <div class="faq__body"><p>There's free patient parking behind the building, entered from Wexley Lane, plus step-free access from the street and a lift to the first floor.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKING ============ -->
+<section class="section book" id="book">
+  <div class="shell book__grid">
+    <div class="book__copy">
+      <p class="eyebrow eyebrow--invert reveal" data-reveal><span class="eyebrow__dot"></span> Book a visit</p>
+      <h2 class="section__title reveal" data-reveal data-delay="60">Let's get you in the diary.</h2>
+      <p class="section__lead reveal" data-reveal data-delay="110">
+        Tell us roughly what you need and when suits. We'll confirm by text within
+        one working hour — usually a lot sooner.
+      </p>
+
+      <ul class="book__info" data-stagger>
+        <li class="reveal" data-reveal>
+          <span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.6-7-10a7 7 0 1 1 14 0c0 5.4-7 10-7 10Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.4" stroke="currentColor" stroke-width="1.5"/></svg></span>
+          <div><strong>18 Wexley Lane</strong>Northbridge, CA 90210</div>
+        </li>
+        <li class="reveal" data-reveal>
+          <span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.5"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><strong>Mon–Fri 7am – 7pm</strong>Saturdays 8am – 2pm</div>
+        </li>
+        <li class="reveal" data-reveal>
+          <span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 3.5 9 3.9l1 3.6-2 1.4a12 12 0 0 0 5.1 5.1l1.4-2 3.6 1 .4 2.4a2 2 0 0 1-2 2.3A15.5 15.5 0 0 1 4.3 5.5a2 2 0 0 1 2.3-2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+          <div><strong>(555) 010-0199</strong>hello@lumina-dental.example</div>
+        </li>
+      </ul>
+    </div>
+
+    <form class="form reveal" id="bookForm" data-reveal data-delay="140" novalidate>
+      <div class="form__row">
+        <div class="field">
+          <input type="text" id="fName" name="name" placeholder=" " autocomplete="name" required />
+          <label for="fName">Full name</label>
+          <small class="field__err" data-err></small>
+        </div>
+      </div>
+      <div class="form__row form__row--2">
+        <div class="field">
+          <input type="email" id="fEmail" name="email" placeholder=" " autocomplete="email" required />
+          <label for="fEmail">Email address</label>
+          <small class="field__err" data-err></small>
+        </div>
+        <div class="field">
+          <input type="tel" id="fPhone" name="phone" placeholder=" " autocomplete="tel" required />
+          <label for="fPhone">Phone number</label>
+          <small class="field__err" data-err></small>
+        </div>
+      </div>
+      <div class="form__row">
+        <div class="field field--select">
+          <select id="fService" name="service" required>
+            <option value="" selected disabled></option>
+            <option>Check-up &amp; clean</option>
+            <option>Cosmetic consultation</option>
+            <option>Whitening</option>
+            <option>Clear aligners</option>
+            <option>Crown, implant or bridge</option>
+            <option>Something urgent</option>
+          </select>
+          <label for="fService">What do you need?</label>
+          <small class="field__err" data-err></small>
+        </div>
+      </div>
+      <div class="form__row">
+        <span class="field__legend">Preferred time</span>
+        <div class="chips" role="group" aria-label="Preferred time">
+          <button type="button" class="chip is-active" data-chip>Mornings</button>
+          <button type="button" class="chip" data-chip>Afternoons</button>
+          <button type="button" class="chip" data-chip>Evenings</button>
+          <button type="button" class="chip" data-chip>Saturdays</button>
+        </div>
+      </div>
+      <div class="form__row">
+        <div class="field">
+          <textarea id="fNotes" name="notes" rows="3" placeholder=" "></textarea>
+          <label for="fNotes">Anything we should know? (optional)</label>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn--primary btn--lg btn--block" id="submitBtn" data-magnet="5">
+        <span class="btn__label">Request my appointment</span>
+        <span class="btn__spin" aria-hidden="true"></span>
+      </button>
+      <p class="form__fine">Demo form — nothing is sent anywhere.</p>
+
+      <div class="form__done" id="formDone" hidden>
+        <span class="form__tick" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <h3>Request received</h3>
+        <p>In a live site this would land in your practice inbox. We'd text back to confirm within the hour.</p>
+        <button type="button" class="btn btn--ghost btn--sm" id="formReset">Send another</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="shell footer__grid">
+    <div class="footer__brand">
+      <a class="brand brand--footer" href="#top">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M16 5c-2.1-1.6-5-2.3-7.3-1.1C6 5.2 5 8.2 5.4 11.4c.3 2.5 1.2 4.6 1.8 7 .5 2.1.7 4.3 1.4 6.3.4 1.2 1.3 2.6 2.7 2.4 1.5-.2 1.9-2 2.2-3.2.4-1.6.7-3.4 1.8-4.6.6-.6 1.6-.6 2.2 0 1.1 1.2 1.4 3 1.8 4.6.3 1.2.7 3 2.2 3.2 1.4.2 2.3-1.2 2.7-2.4.7-2 .9-4.2 1.4-6.3.6-2.4 1.5-4.5 1.8-7C27.9 8.2 26.9 5.2 24.3 3.9 22 2.7 19.1 3.4 17 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand__text">Lumina<em>Dental Studio</em></span>
+      </a>
+      <p>Calm, careful, unhurried dentistry in Northbridge since 2001.</p>
+      <div class="footer__social">
+        <a href="#top" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="7" r="1.2" fill="currentColor"/></svg></a>
+        <a href="#top" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none"><path d="M14.5 8.5h2.2V5.6h-2.6c-2.3 0-3.6 1.5-3.6 3.7v1.6H8.2v3h2.3V21h3.1v-7.1h2.4l.4-3h-2.8V9.6c0-.7.3-1.1.9-1.1Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></a>
+        <a href="#top" aria-label="Google reviews"><svg viewBox="0 0 24 24" fill="none"><path d="M21 12.2c0 5-3.4 8.3-8.4 8.3a8.5 8.5 0 1 1 5.8-14.8l-2.4 2.3A5.1 5.1 0 1 0 17.4 13h-4.8v-3H21c.1.4.1.8.1 1.2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+
+    <nav class="footer__col" aria-label="Treatments">
+      <h4>Treatments</h4>
+      <a href="#services">Check-ups &amp; hygiene</a>
+      <a href="#services">Cosmetic dentistry</a>
+      <a href="#services">Clear aligners</a>
+      <a href="#services">Implants &amp; crowns</a>
+      <a href="#services">Emergency care</a>
+    </nav>
+
+    <nav class="footer__col" aria-label="Practice">
+      <h4>Practice</h4>
+      <a href="#about">Why Lumina</a>
+      <a href="#team">Meet the team</a>
+      <a href="#pricing">Membership plans</a>
+      <a href="#faq">FAQ</a>
+      <a href="#book">Book a visit</a>
+    </nav>
+
+    <div class="footer__col footer__col--visit">
+      <h4>Visit us</h4>
+      <p>18 Wexley Lane<br />Northbridge, CA 90210</p>
+      <p><a href="tel:+15550100199">(555) 010-0199</a><br /><a href="mailto:hello@lumina-dental.example">hello@lumina-dental.example</a></p>
+      <p class="footer__hours"><strong>Mon–Fri</strong> 7am – 7pm<br /><strong>Sat</strong> 8am – 2pm</p>
+    </div>
+  </div>
+
+  <div class="shell footer__base">
+    <p>© <span id="year">2026</span> Lumina Dental Studio — a fictional practice built as a website demo.</p>
+    <p class="footer__legal"><a href="#top">Privacy</a><a href="#top">Accessibility</a><a href="#top">Terms</a></p>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none"><path d="M12 19V6m0 0-6 6m6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/three-d.js"></script>
+</body>
+</html>

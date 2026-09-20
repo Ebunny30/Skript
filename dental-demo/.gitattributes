@@ -1,0 +1,9 @@
+# The repository root sets `* text eol=lf`, which would apply line-ending
+# normalisation to these binaries and corrupt them. Mark them explicitly.
+*.webp binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.avif binary
+*.woff  binary
+*.woff2 binary
